@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<style>
+.process-section{width:100%;margin: 0  auto;display: flex;
+}
+.process-section .process-left{flex:1 ;margin-right: 32px;
+}
+.process-section .process-right{flex:1 ;
+}
+.process-item{display: flex;height: 140px;background-color: #f4f4f4;
+}
+.process-item .material-write{flex: 1;padding: 20px;padding-right: 0px;
+}
+.process-item .material-write h3{
+    margin-bottom: -10px;
+    margin-top: -8px;
+}
+.process-item{margin-bottom: 32px;
+}
+.process-item .material-photo{margin-left:32px;flex: 0.5;
+}
+.process-item .material-photo img{width: 100%;height: 100%;
+}
+.process_last{margin: 0 auto;width: 100%;background-color:#f4f4f4;padding: 20px;
+    box-sizing: border-box;
+}
+/* 制作工艺工具 */
+.production-tools {
+            display: flex;
+            justify-content: space-between;
+            gap: 35px;
+            margin-bottom: 40px;
+        }
+
+       .production-tools div {
+        flex: 1;
+        }
+
+       .production-tools img {
+            width: 100%;
+            height: 250px;
+        }
+</style>
+<body>
+    <!-- 导航条 -->
+    <header>
+        <div class="navbar-content">
+            <nav class="navbar">
+                <div class="nav_w">
+                    <div class="logo" style="font-family: '微软雅黑';">
+                        非遗文化油纸伞宣传网
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="./index.html" >首页</a></li>
+                        <li><a href="./history.html" >历史渊源</a></li>
+                        <li><a href="./production.html" style="font-weight: bolder; border-bottom: 2px solid #fff;">制作工艺</a></li>
+                        <li><a href="./styles.html">样式种类</a></li>
+                        <li><a href="./culture.html">文化内涵</a></li>
+                        <li><a href="./artists.html">传承艺人</a></li>
+                        <li><a href="./protection.html" >联系我们</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- 轮播图 -->
+    <div class="slider">
+        <div class="slide active">
+            <img src="./images/ban1.jpg" alt="轮播图1">
+        </div>
+        <div class="slide">
+            <img src="./images/ban2.jpg" alt="轮播图2">
+        </div>
+        <div class="slide">
+            <img src="./images/ban3.jpg" alt="轮播图3">
+        </div>
+    </div> 
+    <!-- 主要内容 -->
+    <div class="content_mount">
+            <div class="content_box">
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">The Production Process Of Intangible Cultural Heritage</p>
+                    <p class="school_font">非遗油纸伞的制作工艺</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                 <!-- 制作工艺流程部分 -->
+                 <section class="process-section">
+                    <div class="process-left">
+                        <div class="process-item">
+                            <div class="material-write filter-age-desc">
+                                <h3>选料</h3>
+                                <p class="hui">非遗油纸伞的制作始于对原料的严格筛选。精选生长期三年以上的优质毛竹，其竹质坚韧、纹理细密，是制作伞骨的绝佳材料。而伞面用纸则选用韧性极佳的桑皮纸，它轻薄透气且吸水性适中。此外，还需准备纯天然的熟桐油，为伞面赋予防水防腐的特性，这些原料为油纸伞的品质奠定了坚实基础。</p>
+                            </div>
+                            <div class="material-photo">
+                                <img src="./images/product1.jpg" alt="选料">    
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="material-write filter-age-desc">
+                                <h3>制骨</h3>
+                                <p class="hui">将选好的毛竹经过破竹、削条等工序，制成粗细均匀的伞骨竹条。每根竹条都需精心打磨，去除毛刺，使其表面光滑。随后，通过钻孔、蒸煮等处理，增强竹条的韧性和防腐性，再按照严格的尺寸和角度，将伞骨部件逐一组装，构成油纸伞坚固而精巧的骨架结构。</p>
+                            </div>
+                            <div class="material-photo">
+                                <img src="./images/bamboo_process.jpg" alt="制骨">    
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="material-write filter-age-desc">
+                                <h3>裱伞</h3>
+                                <p class="hui">将裁剪好的桑皮纸用特制的浆糊均匀地粘贴在伞骨上。这一步骤需格外细心，确保纸张平整无皱、紧密贴合伞骨。粘贴过程中，要让纸张充分吸收浆糊，待其干燥后，方能使伞面牢固地附着于伞骨之上，形成油纸伞的雏形。</p>
+                            </div>
+                            <div class="material-photo">
+                                <img src="./images/paper_mounting.jpg" alt="裱伞">    
+                            </div>
+                        </div>
+                    </div>
+                    <div class="process-right">
+                        <div class="process-item">
+                            <div class="material-photo" style="margin-left: 0; margin-right: 32px;">
+                                <img src="./images/pattern_painting.jpg" alt="绘制">    
+                            </div>
+                            <div class="material-write filter-age-desc" style="padding-left: 0px; padding: 20px; ">
+                                <h3>绘制</h3>
+                                <p class="hui">经验丰富的画师手持细笔，在裱好的伞面上精心绘制图案。无论是传统的花鸟鱼虫、山水风景，还是寓意吉祥的民俗纹样，都在画师的笔下栩栩如生。这一过程不仅展现了画师的精湛技艺，更赋予了油纸伞独特的艺术魅力和文化内涵。</p>
+                            </div>
+                        </div>
+                        <div class="process-item">
+                            <div class="material-photo" style="margin-left: 0; margin-right: 32px;">
+                                <img src="./images/oil_application.jpg" alt="上油">    
+                            </div>
+                            <div class="material-write filter-age-desc" style="padding-left: 0px; padding: 20px; ">
+                                <h3>上油</h3>
+                                <p class="hui">用刷子将熟桐油均匀地涂抹在绘制好的伞面上。上油需遵循薄而均匀的原则，确保每一处都能覆盖到位。桐油干燥后，会在伞面形成一层透明的保护膜，不仅使油纸伞具备防水功能，还能让伞面呈现出古朴的光泽，同时延长其使用寿命。</p>
+                            </div>      
+                        </div>
+                        <div class="process-item">
+                            <div class="material-photo" style="margin-left: 0; margin-right: 32px;">
+                                <img src="./images/final_assembly.jpg" alt="组装">    
+                            </div>
+                            <div class="material-write filter-age-desc" style="padding-left: 0px; padding: 20px; ">
+                                <h3>组装</h3>
+                                <p  class="hui">将制作好的伞骨、伞面与伞柄进行最后的组装。安装伞头、伞尾等部件，并通过穿线固定，确保伞骨开合顺畅、结构稳固。经过这道工序，一把凝聚着匠人智慧与心血的非遗油纸伞便制作完成，兼具实用价值与艺术美感。</p>
+                            </div>          
+                        </div>     
+                    </div>
+                </section> 
+                <div class="process_last">
+                    <div class="process-item-last">
+                        <div class="material-write">
+                            <h3>检验与修饰</h3>
+                            <p class="hui">制作完成的油纸伞需经过严格检验，检查伞骨的牢固度、伞面的平整度以及开合的灵活性。若发现瑕疵，匠人会及时进行修补和调整。最后，对伞面图案进行细致修饰，清理多余油迹，让每一把油纸伞都以完美的姿态展现非遗工艺的精湛与魅力。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 制作工艺工具  -->
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big"> Intangible Cultural Tool</p>
+                    <p class="school_font">油纸伞的制作工具</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <div class="production-tools">
+                    <div>
+                        <img src="./images/tool1.jpg" alt="工具图片1">
+                    </div>
+                    <div>
+                        <img src="./images/tool2.jpg" alt="工具图片2">
+                    </div>
+                    <div>
+                        <img src="./images/tool3.jpg" alt="工具图片3">
+                    </div>
+                </div>
+
+            </div>
+    </div>
+    <!-- 底部 -->
+    <footer>
+            <div class="footer-container">
+                <div class="about-us">
+                    <h3>关于我们</h3>
+                    <p style="text-align: left;">非遗文化油纸伞宣传网致力于推广非遗油纸伞文化，为大众提供最全面、最深入的油纸伞知识和相关服务。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa fa-wechat"></i></a>
+                        <a href="#"><i class="fa fa-qq"></i></a>
+                        <a href="#"><i class="fa fa-weibo"></i></a>
+                        <a href="#"><i class="fa fa-douyin"></i></a>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#">历史渊源</a></li>
+                        <li><a href="#">制作工艺</a></li>
+                        <li><a href="#">样式种类</a></li>
+                        <li><a href="#">文化内涵</a></li>
+                    </ul>
+                </div>
+                <div class="contact-us">
+                    <h3>联系我们</h3>
+                    <p>地址：[具体地址]</p>
+                    <p>电话：[电话号码]</p>
+                    <p>邮箱：admin@[邮箱域名]</p>
+                    <p>工作时间：周一至周五 9:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 非遗文化油纸伞宣传网站 版权所有 | 备[备案号]号</p>
+            </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./common.css">
+    <link rel="stylesheet" href="http://at.alicdn.com/t/c/font_4872656_en955gkos8u.css">
+</head>
+<style>
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 60px 0 40px 0;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.contact-item .iconfont{
+    width: 50px;
+    height: 50px;
+    background-color: #3c5671;
+    line-height: 50px;
+    text-align: center;
+    font-size: 24px;
+    margin-right: 10px;
+    margin-top: -14px;
+    color: #fff;
+}
+.icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 15px;
+}
+
+.contact-info span {
+  font-weight: bold;
+}  
+/* 留言 */
+.contact-form { width: 100%;margin-bottom: 30px;
+ padding: 20px;box-sizing: border-box;
+}
+form {display: flex;flex-direction: column;
+}
+.form-row {display: flex;justify-content: space-between;
+  margin-bottom: 15px;
+}
+.form-row input,
+textarea {width: 48%;padding: 10px;border: 1px solid #ccc;
+  border-radius: 3px;
+}
+textarea {width: 100%;
+}
+button {
+    background-color: #3c5671;color: white;
+  padding: 10px 20px;border: none;border-radius: 3px;cursor: pointer;
+}
+</style>
+<body>
+    <!-- 导航条 -->
+    <header>
+        <div class="navbar-content">
+            <nav class="navbar">
+                <div class="nav_w">
+                    <div class="logo" style="font-family: '微软雅黑';">
+                        非遗文化油纸伞宣传网
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="./index.html" >首页</a></li>
+                        <li><a href="./history.html" >历史渊源</a></li>
+                        <li><a href="./production.html" >制作工艺</a></li>
+                        <li><a href="./styles.html">样式种类</a></li>
+                        <li><a href="./culture.html">文化内涵</a></li>
+                        <li><a href="./artists.html">传承艺人</a></li>
+                        <li><a href="./protection.html" style="font-weight: bolder; border-bottom: 2px solid #fff;">联系我们</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- 轮播图 -->
+    <div class="slider">
+        <div class="slide active">
+            <img src="./images/ban1.jpg" alt="轮播图1">
+        </div>
+        <div class="slide">
+            <img src="./images/ban2.jpg" alt="轮播图2">
+        </div>
+        <div class="slide">
+            <img src="./images/ban3.jpg" alt="轮播图3">
+        </div>
+    </div> 
+    <!-- 主要内容 -->
+    <div class="content_mount">
+            <div class="content_box">
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">Dialogue with Intangible Cultural Heritage Oil-paper Umbrellas</p>
+                    <p class="school_font">与非遗油纸伞对话</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-item">
+                      <div class="iconfont icon-dianhua "></div>
+                      <div class="contact-info">
+                        <span >电话</span>
+                        <p class="font_d">+86 731 12345678</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="iconfont icon-youxiang "></div>
+                      <div class="contact-info">
+                        <span >传真</span>
+                        <p  class="font_d">+86 731 87654321</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="iconfont icon-line-phone-full "></div>
+                      <div class="contact-info">
+                        <span >邮箱</span>
+                        <p class="font_d">hunanenv@supervise.org</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="iconfont icon-dizhi "></div>
+                      <div class="contact-info">
+                        <span >地址</span>
+                        <p class="font_d">湖南省长沙市XX路XX号（邮编410000）</p>
+                      </div>
+                    </div>
+                </div>
+                <div class="contact-container" style="padding: 30px 0 40px 0;">
+                    <div class="contact-item">
+                      <div class="iconfont icon-weixin "></div>
+                      <div class="contact-info">
+                        <span >微信</span>
+                        <p class="font_d">uuu731 12345678</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="iconfont icon-weibo "></div>
+                      <div class="contact-info">
+                        <span >微博</span>
+                        <p  class="font_d">weib 731 876543087</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="iconfont icon-douyin "></div>
+                      <div class="contact-info">
+                        <span >官方抖音</span>
+                        <p class="font_d">677anenv@supervise.org</p>
+                      </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="iconfont icon-hfj_hospital "></div>
+                      <div class="contact-info">
+                        <span >紧急救济</span>
+                        <p class="font_d">678长沙市XX路XX号（紧急418700）</p>
+                      </div>
+                    </div>
+                </div>
+                <!-- 留言 -->
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">Message Center</p>
+                    <p class="school_font">留言中心</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <section class="contact-form">
+                    <form action="#">
+                      <div class="form-row">
+                        <input type="text" placeholder="姓名 *" required>
+                        <input type="text" placeholder="电话 *" required>
+                      </div>
+                      <div class="form-row">
+                        <input type="text" placeholder="地址">
+                        <input type="email" placeholder="E-mail *" required>
+                      </div>
+                      <div class="form-row">
+                        <input type="text" placeholder="主题 *" required>
+                        <input type="text" placeholder="验证码 *" required>
+                    </div>
+                      <div class="form-row">
+                        <textarea placeholder="您的问题或建议" style="height: 180px;"></textarea>
+                      </div>
+                      <button type="submit">发送邮件</button>
+                    </form>
+                </section>
+            </div>
+    </div>
+    <!-- 底部 -->
+    <footer>
+            <div class="footer-container">
+                <div class="about-us">
+                    <h3>关于我们</h3>
+                    <p style="text-align: left;">非遗文化油纸伞宣传网致力于推广非遗油纸伞文化，为大众提供最全面、最深入的油纸伞知识和相关服务。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa fa-wechat"></i></a>
+                        <a href="#"><i class="fa fa-qq"></i></a>
+                        <a href="#"><i class="fa fa-weibo"></i></a>
+                        <a href="#"><i class="fa fa-douyin"></i></a>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#">历史渊源</a></li>
+                        <li><a href="#">制作工艺</a></li>
+                        <li><a href="#">样式种类</a></li>
+                        <li><a href="#">文化内涵</a></li>
+                    </ul>
+                </div>
+                <div class="contact-us">
+                    <h3>联系我们</h3>
+                    <p>地址：[具体地址]</p>
+                    <p>电话：[电话号码]</p>
+                    <p>邮箱：admin@[邮箱域名]</p>
+                    <p>工作时间：周一至周五 9:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 非遗文化油纸伞宣传网站 版权所有 | 备[备案号]号</p>
+            </div>
+    </footer>
+</body>
+</html>

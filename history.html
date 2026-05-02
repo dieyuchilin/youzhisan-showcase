@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<style>
+.timeline {
+    position: relative;
+    padding: 0 5px;
+    box-sizing: border-box; 
+    height: 1308px;   
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background-color: #d4d4d4;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-item {
+    position: relative;
+    margin: 20px 0;
+    padding: 20px;
+    width: 42%;
+    border-radius: 6px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-item:nth-child(odd) {
+    left: 0;
+}
+
+.timeline-item:nth-child(even) {
+    left: 55%;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 29px;
+    background-color: #3c5671;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-item:nth-child(odd)::before {
+    right: -11px;
+}
+
+.timeline-item:nth-child(even)::before {
+    left: -9px;
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.timeline-item:nth-child(odd)::after {
+    border-left: 10px solid #ffffff;
+    right: -10px;
+}
+
+.timeline-item:nth-child(even)::after {
+    border-right: 10px solid #ffffff;
+    left: -10px;
+}
+
+.timeline-item[data-date]::before {
+    content: attr(data-date);
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: bold;
+    color: #fff;
+    width: 120px;
+    text-align: center;
+}
+
+.timeline-item:nth-child(odd)[data-date]::before {
+    right: -130px;
+}
+
+.timeline-item:nth-child(even)[data-date]::before {
+    left: -130px;
+}
+
+.timeline-item p {
+    margin: 0;
+    color: #3c5671;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.timeline-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}    
+</style>
+<body>
+    <!-- 导航条 -->
+    <header>
+        <div class="navbar-content">
+            <nav class="navbar">
+                <div class="nav_w">
+                    <div class="logo" style="font-family: '微软雅黑';">
+                        非遗文化油纸伞宣传网
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="./index.html" >首页</a></li>
+                        <li><a href="./history.html" style="font-weight: bolder; border-bottom: 2px solid #fff;">历史渊源</a></li>
+                        <li><a href="./production.html">制作工艺</a></li>
+                        <li><a href="./styles.html">样式种类</a></li>
+                        <li><a href="./culture.html">文化内涵</a></li>
+                        <li><a href="./artists.html">传承艺人</a></li>
+                        <li><a href="./protection.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- 轮播图 -->
+    <div class="slider">
+        <div class="slide active">
+            <img src="./images/ban1.jpg" alt="轮播图1">
+        </div>
+        <div class="slide">
+            <img src="./images/ban2.jpg" alt="轮播图2">
+        </div>
+        <div class="slide">
+            <img src="./images/ban3.jpg" alt="轮播图3">
+        </div>
+    </div> 
+    <!-- 主要内容 -->
+    <div class="content_mount">
+            <div class="content_box">
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">Explore the World of Oil-paper Umbrellas</p>
+                    <p class="school_font">探索非遗油纸伞历史溯源</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <div class="timeline w">
+                    <div class="timeline-item" data-date="春秋战国时期">
+                        <p>油纸伞雏形初现，以竹为骨、帛布为面，仅为贵族阶层遮阳挡雨之物，虽工艺简陋，却开启了伞具文明的篇章。</p>
+                    </div>
+                    <div class="timeline-item" data-date="东汉时期">
+                        <p>蔡伦改进造纸术后，纸张逐渐应用于伞面制作，油纸伞正式成型。轻便且成本降低，开始在民间小范围流传。</p>
+                    </div>
+                    <div class="timeline-item" data-date="唐朝">
+                        <p>经济文化繁荣，油纸伞制作工艺显著提升。伞骨雕琢更为精细，伞面开始绘制简单花卉图案，成为文人雅士喜爱的随身之物，也随着丝绸之路传播至周边国家。</p>
+                    </div>
+                    <div class="timeline-item" data-date="宋朝">
+                        <p>手工业蓬勃发展，油纸伞制作形成规模化产业。出现专业制伞作坊，工艺分工明确，图案题材丰富，除花卉外，山水、人物等图案也广泛应用，成为市井常见的生活用品。</p>
+                    </div>
+                    <div class="timeline-item" data-date="元朝">
+                        <p>随着疆域扩张与文化交流，油纸伞工艺吸收多民族元素。在设计上融合了西域纹样，制作技术传播至更远地区，推动了东亚地区伞文化的发展。</p>
+                    </div>
+                    <div class="timeline-item" data-date="明朝">
+                        <p>油纸伞发展至鼎盛阶段，各地形成独特风格。如四川泸州油纸伞以工艺精湛著称，湖南油纸伞则以图案精美闻名。朝廷将其列为贡品，民间婚嫁、祭祀等活动也离不开油纸伞。</p>
+                    </div>
+                    <div class="timeline-item" data-date="清朝">
+                        <p>油纸伞不仅在国内盛行，还大量出口至欧洲、东南亚等地。西方绘画技法传入，部分油纸伞采用中西合璧的图案风格，成为东西方文化交流的载体之一。</p>
+                    </div>
+                    <div class="timeline-item" data-date="民国时期">
+                        <p>受工业化影响，油纸伞行业面临挑战。但手工艺人坚守传统，同时进行改良创新，如改进伞骨结构使其更牢固，采用新型染料丰富色彩，油纸伞依然在日常生活与文化活动中占据重要地位。</p>
+                    </div>
+                    <div class="timeline-item" data-date="新中国成立后">
+                        <p>政府重视传统手工艺，油纸伞制作技艺得到保护与传承。成立合作社与研究机构，整合民间工艺资源，培养新一代传承人，推动油纸伞制作工艺的标准化与现代化发展。</p>
+                    </div>
+                    <div class="timeline-item" data-date="近年">
+                        <p>油纸伞制作技艺入选国家级非物质文化遗产名录，受到全球关注。通过非遗展览、文化旅游、文创开发等形式，油纸伞从实用工具转变为文化符号，在现代社会中焕发新的生机。</p>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <!-- 底部 -->
+    <footer>
+            <div class="footer-container">
+                <div class="about-us">
+                    <h3>关于我们</h3>
+                    <p style="text-align: left;">非遗文化油纸伞宣传网致力于推广非遗油纸伞文化，为大众提供最全面、最深入的油纸伞知识和相关服务。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa fa-wechat"></i></a>
+                        <a href="#"><i class="fa fa-qq"></i></a>
+                        <a href="#"><i class="fa fa-weibo"></i></a>
+                        <a href="#"><i class="fa fa-douyin"></i></a>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#">历史渊源</a></li>
+                        <li><a href="#">制作工艺</a></li>
+                        <li><a href="#">样式种类</a></li>
+                        <li><a href="#">文化内涵</a></li>
+                    </ul>
+                </div>
+                <div class="contact-us">
+                    <h3>联系我们</h3>
+                    <p>地址：[具体地址]</p>
+                    <p>电话：[电话号码]</p>
+                    <p>邮箱：admin@[邮箱域名]</p>
+                    <p>工作时间：周一至周五 9:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 非遗文化油纸伞宣传网站 版权所有 | 备[备案号]号</p>
+            </div>
+    </footer>
+</body>
+</html>

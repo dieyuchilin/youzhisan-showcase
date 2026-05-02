@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<style>
+  .oil-paper-umbrella-intro {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        p {
+            padding: 0;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 500;
+
+        }
+        .school_title .school_big{
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 11px;
+}
+       .oil-paper-umbrella-intro .left-section {
+            flex: 2.2;
+            background-color: #f4f4f4;
+            padding-right: 30px;
+        }
+
+       .left-section h2 {
+            font-size: 20px;
+            font-weight: 500;
+            margin-top: 8px;
+        }
+
+       .left-section p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-top: 13px;
+            color: #474747;
+        }
+
+       .right-section {
+            flex: 1;
+        }
+
+       .detail-btn {
+            display: inline-block;
+            background-color: #3c5671;
+            color: white;
+            padding: 10px 40px;
+            text-decoration: none;
+            margin-top: 45px;
+            margin-bottom: 20px;
+        }
+
+       .right-section img {
+            width: 100%;
+            height: 235px;
+            margin-bottom: 10px;
+        }
+
+       .right-section ul li {
+            padding: 8px 0;
+        }
+
+       .li-content {
+            display: inline-block;
+            width: 70%;
+        }
+
+       .li-number {
+            display: inline-block;
+            width: 20%;
+            text-align: right;
+        }
+        .lost-items-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+   .lost-item {
+    flex: 1;
+    background-color: #f4f4f4;
+    }
+
+   .lost-item img {
+      width: 100%;
+      height: 240px;
+    }
+    .lost_bot{
+        padding:4px 15px 17px 15px;
+    }
+   .lost-item h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+   .lost-item p {
+      font-size: 14px;
+      color: #666;
+      line-height: 1.6;
+    }
+    /* 信息板块整体样式 */
+.info-section {
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+/* 单个信息项样式 */
+.info-item {
+    flex: 1;
+  margin-bottom: 20px;
+  display: flex;
+  background-color: #f9f9f9;
+  margin-right: 32px;
+}
+
+/* 图片样式 */
+.info-item img {
+  width: 50%;
+  height: 185px;
+  display: block;
+}
+
+/* 信息内容样式 */
+.info-content {
+  width: 50%;
+  padding: 20px;
+}
+
+.info-content h2 {
+  margin-top: 0;
+  color: #3c5671;
+  font-size: 20px;
+}
+
+/* 按钮样式 */
+.btn {
+  display: inline-block;
+  background-color: #3c5671;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+</style>
+<body>
+    <!-- 导航条 -->
+    <header >
+        <div class="navbar-content">
+            <nav class="navbar">
+                <div class="nav_w">
+                    <div class="logo" style="font-family: '微软雅黑';">
+                        非遗文化油纸伞宣传网
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="./index.html" style="font-weight: bolder; border-bottom: 2px solid #fff;">首页</a></li>
+                        <li><a href="./history.html">历史渊源</a></li>
+                        <li><a href="./production.html">制作工艺</a></li>
+                        <li><a href="./styles.html">样式种类</a></li>
+                        <li><a href="./culture.html">文化内涵</a></li>
+                        <li><a href="./artists.html">传承艺人</a></li>
+                        <li><a href="./protection.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- 轮播图 -->
+    <div class="slider">
+        <div class="slide active">
+            <img src="./images/ban1.jpg" alt="轮播图1">
+        </div>
+        <div class="slide">
+            <img src="./images/artist3.jpg" alt="轮播图2">
+        </div>
+        <div class="slide">
+            <img src="./images/artist6.jpg" alt="轮播图3">
+        </div>
+    </div> 
+    <!-- 主要内容 -->
+    <div class="content_mount">
+            <div class="content_box">
+                <!-- 欢迎语 -->
+                <div class="oil-paper-umbrella-intro">
+                    <div class="left-section" style="padding-left: 30px;">
+                        <p>Welcome to the World of Oil-paper Umbrellas</p>
+                        <h2>
+                            欢迎来到非遗油纸伞文化宣传网站
+                        </h2>
+                        <div style="width: 40px; height: 10px; background-color: #3c5671;"></div>
+                        <p>
+                            本网站是非遗油纸伞文化宣传的重要窗口。我们致力于对非遗油纸伞文化进行全面、
+                            深入、系统的传承与推广。通过展示制作工艺、分享文化内涵、讲述传承故事等多种方式，
+                            我们守护着这一珍贵的传统文化遗产。在这里，您可以了解到非遗油纸伞最新的动态、
+                            传统技艺展示、相关文化活动以及艺术创作等信息。同时，我们也为爱好者提供了交流互动的平台，
+                            鼓励大家共同参与到非遗油纸伞文化的传承与发展中来。让我们携手共进，共同为非遗油纸伞文化的传承贡献自己的力量
+                            ，让这一传统技艺永远绽放生机与活力。
+                        </p>
+                        <a href="#" class="detail-btn">查看详情 >> </a>
+                    </div>
+                    <div class="right-section">
+                        <img src="./images/umbrella.jpg" alt="Oil-paper Umbrella Image">
+                        <ul>
+                            <li>
+                                <div class="li-content">
+                                    <span>传统制作工艺展示</span>
+                                </div>
+                                <span class="li-number">. 01 .</span>
+                            </li>
+                            <li>
+                                <div class="li-content">
+                                    <span>文化内涵与艺术价值</span>
+                                </div>
+                                <span class="li-number">. 02 .</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- 油纸伞文化 -->
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">Explore the World of Oil-paper Umbrellas</p>
+                    <p class="school_font">探索非遗油纸伞的世界</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <div class="lost-items-list">
+                    <div class="lost-item">
+                        <img src="./images/umbrella1.jpg" alt="传统手绘油纸伞">
+                        <div class="lost_bot">
+                            <h3>传统手绘油纸伞</h3>
+                            <p>特色：伞面绘有精美的花鸟图案，展现传统工艺魅力<br>历史：传承百年技艺</p>
+                        </div>
+                    </div>
+                    <div class="lost-item">
+                        <img src="./images/umbrella2.jpg" alt="现代创意油纸伞">
+                        <div class="lost_bot">
+                            <h3>现代创意油纸伞</h3>
+                            <p>特色：融合现代设计元素，色彩鲜艳活泼<br>用途：适合时尚出行与装饰</p>
+                        </div>
+                    </div>
+                    <div class="lost-item">
+                        <img src="./images/umbrella3.jpg" alt="古典书法油纸伞">
+                        <div class="lost_bot">
+                            <h3>古典书法油纸伞</h3>
+                            <p>特色：伞面书写经典诗词，蕴含文化韵味<br>风格：古朴典雅</p>
+                        </div>
+                    </div>
+                    <div class="lost-item">
+                        <img src="./images/umbrella4.jpg" alt="民俗风情油纸伞">
+                        <div class="lost_bot">
+                            <h3>民俗风情油纸伞</h3>
+                            <p>特色：展现地方民俗特色图案，具有地域文化代表性<br>寓意：承载美好祝福</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 油纸伞咨询 -->
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">Uncover the Artistry of Traditional Oil-paper Umbrellas</p>
+                    <p class="school_font">探寻传统油纸伞的匠心艺术</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <section class="info-section">
+                    <div class="info-item">
+                        <img src="./images/oil_paper_umbrella_history.jpg" alt="油纸伞历史场景">
+                        <div class="info-content">
+                            <h2>01 历史溯源</h2>
+                            <p>追溯油纸伞千年历史脉络，了解从宫廷雅器到民间瑰宝的传奇演变……</p>
+                            <a href="#" class="btn">深入了解</a>
+                        </div>
+                    </div>
+                    <div class="info-item" style="margin-right: 0;">
+                        <img src="./images/oil_paper_umbrella_craft.jpg" alt="油纸伞制作过程">
+                        <div class="info-content">
+                            <h2>02 工艺传承</h2>
+                            <p>解密90余道纯手工工序，感受匠人指尖流转的非遗技艺魅力……</p>
+                            <a href="#" class="btn">观看工艺</a>
+                        </div>
+                    </div>
+                </section>
+                <section class="info-section">
+                    <div class="info-item">
+                        <img src="./images/oil_paper_umbrella_style.jpg" alt="特色油纸伞样式">
+                        <div class="info-content">
+                            <h2>03 艺术美学</h2>
+                            <p>欣赏花鸟山水、书法刺绣等经典纹样，领略油纸伞的东方美学意境……</p>
+                            <a href="#" class="btn">品味美学</a>
+                        </div>
+                    </div>
+                    <div class="info-item" style="margin-right: 0;">
+                        <img src="./images/oil_paper_umbrella_activity.jpg" alt="油纸伞文化活动">
+                        <div class="info-content">
+                            <h2>04 文化体验</h2>
+                            <p>参与非遗工坊体验、主题展览等活动，亲手绘制属于你的油纸伞故事……</p>
+                            <a href="#" class="btn">报名参与</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+    </div>
+    <!-- 底部 -->
+    <footer>
+            <div class="footer-container">
+                <div class="about-us">
+                    <h3>关于我们</h3>
+                    <p style="text-align: left;">非遗文化油纸伞宣传网致力于推广非遗油纸伞文化，为大众提供最全面、最深入的油纸伞知识和相关服务。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa fa-wechat"></i></a>
+                        <a href="#"><i class="fa fa-qq"></i></a>
+                        <a href="#"><i class="fa fa-weibo"></i></a>
+                        <a href="#"><i class="fa fa-douyin"></i></a>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#">历史渊源</a></li>
+                        <li><a href="#">制作工艺</a></li>
+                        <li><a href="#">样式种类</a></li>
+                        <li><a href="#">文化内涵</a></li>
+                    </ul>
+                </div>
+                <div class="contact-us">
+                    <h3>联系我们</h3>
+                    <p>地址：[具体地址]</p>
+                    <p>电话：[电话号码]</p>
+                    <p>邮箱：admin@[邮箱域名]</p>
+                    <p>工作时间：周一至周五 9:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 非遗文化油纸伞宣传网站 版权所有 | 备[备案号]号</p>
+            </div>
+    </footer>
+    <script>
+        // 简单的轮播图切换逻辑
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + slides.length) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        setInterval(() => {
+            showSlide(currentSlide + 1);
+        }, 3000);
+            </script>
+</body>
+</html>

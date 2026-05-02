@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./common.css">
+</head>
+<style>
+ .item-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+       .item {
+            flex: 1;
+            overflow: hidden;
+            margin-right: 30px;
+            background-color: #f4f4f4;
+        }
+        .item .item_de{
+            padding: 15px;
+        }
+        .item .item_de .dian{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+       .item img {
+            width: 100%;
+            height: 200px;
+        }
+
+       .item h4 {
+            margin: 0;
+            font-size: 19px;
+            font-weight: 400;
+        }
+
+       .item p {
+            margin: 5px 0;
+            font-size: 15px;
+            color: #666;
+        }
+
+       .item-icon {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            margin-right: 5px;
+            background-repeat: no-repeat;
+            background-size: contain;
+        } 
+</style>
+<body>
+    <!-- 导航条 -->
+    <header>
+        <div class="navbar-content">
+            <nav class="navbar">
+                <div class="nav_w">
+                    <div class="logo" style="font-family: '微软雅黑';">
+                        非遗文化油纸伞宣传网
+                    </div>
+                    <ul class="nav-links">
+                        <li><a href="./index.html" >首页</a></li>
+                        <li><a href="./history.html" >历史渊源</a></li>
+                        <li><a href="./production.html">制作工艺</a></li>
+                        <li><a href="./styles.html" style="font-weight: bolder; border-bottom: 2px solid #fff;">样式种类</a></li>
+                        <li><a href="./culture.html">文化内涵</a></li>
+                        <li><a href="./artists.html">传承艺人</a></li>
+                        <li><a href="./protection.html">联系我们</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- 轮播图 -->
+    <div class="slider">
+        <div class="slide active">
+            <img src="./images/ban1.jpg" alt="轮播图1">
+        </div>
+        <div class="slide">
+            <img src="./images/ban2.jpg" alt="轮播图2">
+        </div>
+        <div class="slide">
+            <img src="./images/ban3.jpg" alt="轮播图3">
+        </div>
+    </div> 
+    <!-- 主要内容 -->
+    <div class="content_mount">
+            <div class="content_box">
+                <div class="school_title" style="margin-top: 50px;">
+                    <p class="school_big">Styles and Types of Intangible Cultural Heritage</p>
+                    <p class="school_font">非遗油纸伞样式种类</p>
+                    <div class="xian"></div>
+                    <div class="hou" style="margin-bottom: 45px;"></div>
+                </div>
+                <div class="item-list">
+                    <div class="item">
+                        <img src="./images/umbrella_style1.jpg" alt="传统花鸟纹油纸伞">
+                        <div class="item_de">
+                            <h4>传统花鸟纹油纸伞</h4>
+                            <p>样式类型：古典装饰类</p>
+                            <p>制作艺人：张师傅</p>
+                            <div class="dian">
+                                <p>点击量：2345</p>
+                                <p>收藏数：2012</p>
+                            </div>
+                            <p class="hui3">工艺特色：以传统工笔技法手绘牡丹、喜鹊等图案，色彩艳丽，寓意吉祥富贵</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./images/umbrella_style2.jpg" alt="水墨山水油纸伞">
+                        <div class="item_de">
+                            <h4>水墨山水油纸伞</h4>
+                            <p>样式类型：文人雅趣类</p>
+                            <p>制作艺人：李师傅</p>
+                            <div class="dian">
+                                <p>点击量：2189</p>
+                                <p>收藏数：2234</p>
+                            </div>
+                            <p class="hui3">工艺特色：采用泼墨、留白技法，勾勒出远山近水，尽显江南诗意</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./images/umbrella_style3.jpg" alt="婚庆红绸油纸伞">
+                        <div class="item_de">
+                            <h4>婚庆红绸油纸伞</h4>
+                            <p>样式类型：民俗应用类</p>
+                            <p>制作艺人：王师傅</p>
+                            <div class="dian">
+                                <p>点击量：2567</p>
+                                <p>收藏数：2345</p>
+                            </div>
+                            <p class="hui3">工艺特色：以大红色绸布为面，绣有龙凤呈祥、鸳鸯戏水等图案，用于传统婚俗</p>
+                        </div>
+                    </div>
+                    <div class="item" style="margin-right: 0;">
+                        <img src="./images/umbrella_style4.jpg" alt="儿童迷你油纸伞">
+                        <div class="item_de">
+                            <h4>儿童迷你油纸伞</h4>
+                            <p>样式类型：趣味文创类</p>
+                            <p>制作艺人：赵师傅</p>
+                            <div class="dian">
+                                <p>点击量：2456</p>
+                                <p>收藏数：2456</p>
+                            </div>
+                            <p class="hui3">工艺特色：缩小传统油纸伞比例，绘制卡通图案，适合儿童把玩与装饰</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-list">
+                    <div class="item">
+                        <img src="./images/umbrella_style5.jpg" alt="素色竹骨油纸伞">
+                        <div class="item_de">
+                            <h4>素色竹骨油纸伞</h4>
+                            <p>样式类型：简约实用类</p>
+                            <p>制作艺人：孙师傅</p>
+                            <div class="dian">
+                                <p>点击量：2234</p>
+                                <p>收藏数：2123</p>
+                            </div>
+                            <p class="hui3">工艺特色：以天然竹骨搭配米白色油纸，无多余装饰，突显材质原始美感</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./images/umbrella_style6.jpg" alt="双面异色油纸伞">
+                        <div class="item_de">
+                            <h4>双面异色油纸伞</h4>
+                            <p>样式类型：创新设计类</p>
+                            <p>制作艺人：周师傅</p>
+                            <div class="dian">
+                                <p>点击量：2345</p>
+                                <p>收藏数：2234</p>
+                            </div>
+                            <p class="hui3">工艺特色：伞面正反采用不同色彩，翻转间呈现别样视觉效果</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./images/umbrella_style7.jpg" alt="镂空雕花油纸伞">
+                        <div class="item_de">
+                            <h4>镂空雕花油纸伞</h4>
+                            <p>样式类型：工艺精品类</p>
+                            <p>制作艺人：吴师傅</p>
+                            <div class="dian">
+                                <p>点击量：2123</p>
+                                <p>收藏数：2098</p>
+                            </div>
+                            <p class="hui3">工艺特色：在伞骨和伞面上进行镂空雕花，兼具实用与艺术收藏价值</p>
+                        </div>
+                    </div>
+                    <div class="item" style="margin-right: 0;">
+                        <img src="./images/umbrella_style8.jpg" alt="少数民族纹样油纸伞">
+                        <div class="item_de">
+                            <h4>少数民族纹样油纸伞</h4>
+                            <p>样式类型：民族风情类</p>
+                            <p>制作艺人：郑师傅</p>
+                            <div class="dian">
+                                <p>点击量：2456</p>
+                                <p>收藏数：2345</p>
+                            </div>
+                            <p class="hui3">工艺特色：融入苗族、侗族等少数民族传统纹样，展现独特民族文化</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-list" style="margin-bottom:50px;">
+                    <div class="item">
+                        <img src="./images/umbrella_style9.jpg" alt="书法题字油纸伞">
+                        <div class="item_de">
+                            <h4>书法题字油纸伞</h4>
+                            <p>样式类型：文化雅集类</p>
+                            <p>制作艺人：王师傅</p>
+                            <div class="dian">
+                                <p>点击量：2234</p>
+                                <p>收藏数：2111</p>
+                            </div>
+                            <p class="hui3">工艺特色：邀请书法家题写诗词名句，赋予油纸伞浓厚文化底蕴</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./images/umbrella_style10.jpg" alt="夜光效果油纸伞">
+                        <div class="item_de">
+                            <h4>夜光效果油纸伞</h4>
+                            <p>样式类型：现代科技融合类</p>
+                            <p>制作艺人：陈师傅</p>
+                            <div class="dian">
+                                <p>点击量：2345</p>
+                                <p>收藏数：2222</p>
+                            </div>
+                            <p class="hui3">工艺特色：采用特殊荧光材料绘制图案，夜晚呈现夜光效果，传统与现代结合</p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="./images/umbrella_style11.jpg" alt="立体刺绣油纸伞">
+                        <div class="item_de">
+                            <h4>立体刺绣油纸伞</h4>
+                            <p>样式类型：高端艺术类</p>
+                            <p>制作艺人：杨师傅</p>
+                            <div class="dian">
+                                <p>点击量：2111</p>
+                                <p>收藏数：2089</p>
+                            </div>
+                            <p class="hui3">工艺特色：运用苏绣、湘绣等技法，在伞面绣出立体图案，极具艺术观赏价值</p>
+                        </div>
+                    </div>
+                    <div class="item" style="margin-right: 0; " >
+                        <img src="./images/umbrella_style12.jpg" alt="拼布拼接油纸伞">
+                        <div class="item_de">
+                            <h4>拼布拼接油纸伞</h4>
+                            <p>样式类型：创意手工类</p>
+                            <p>制作艺人：刘师傅</p>
+                            <div class="dian">
+                                <p>点击量：2444</p>
+                                <p>收藏数：2333</p>
+                            </div>
+                            <p class="hui3">工艺特色：将不同色彩、纹理的布料拼接成伞面，形成独特视觉风格</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <!-- 底部 -->
+    <footer>
+            <div class="footer-container">
+                <div class="about-us">
+                    <h3>关于我们</h3>
+                    <p style="text-align: left;">非遗文化油纸伞宣传网致力于推广非遗油纸伞文化，为大众提供最全面、最深入的油纸伞知识和相关服务。</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa fa-wechat"></i></a>
+                        <a href="#"><i class="fa fa-qq"></i></a>
+                        <a href="#"><i class="fa fa-weibo"></i></a>
+                        <a href="#"><i class="fa fa-douyin"></i></a>
+                    </div>
+                </div>
+                <div class="quick-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#">历史渊源</a></li>
+                        <li><a href="#">制作工艺</a></li>
+                        <li><a href="#">样式种类</a></li>
+                        <li><a href="#">文化内涵</a></li>
+                    </ul>
+                </div>
+                <div class="contact-us">
+                    <h3>联系我们</h3>
+                    <p>地址：[具体地址]</p>
+                    <p>电话：[电话号码]</p>
+                    <p>邮箱：admin@[邮箱域名]</p>
+                    <p>工作时间：周一至周五 9:00 - 18:00</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 非遗文化油纸伞宣传网站 版权所有 | 备[备案号]号</p>
+            </div>
+    </footer>
+</body>
+</html>
